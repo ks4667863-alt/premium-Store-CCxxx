@@ -1,0 +1,309 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+
+body{
+    background:#0b1120;
+    color:white;
+}
+
+
+/* Header */
+
+header{
+    padding:50px 20px;
+    text-align:center;
+    background:linear-gradient(135deg,#111827,#1d4ed8);
+}
+
+
+header h1{
+    font-size:42px;
+    color:#38bdf8;
+}
+
+
+header p{
+    margin-top:10px;
+    color:#e2e8f0;
+    font-size:18px;
+}
+
+
+
+/* Main Container */
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+    padding:40px 0;
+}
+
+
+.container h2{
+    text-align:center;
+    margin-bottom:30px;
+}
+
+
+
+/* Cards */
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+
+
+.card{
+
+    background:rgba(255,255,255,0.08);
+
+    border:1px solid rgba(255,255,255,0.15);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    text-align:center;
+
+    transition:0.3s;
+
+    backdrop-filter:blur(10px);
+
+}
+
+
+
+.card:hover{
+
+    transform:translateY(-10px);
+
+    box-shadow:0 0 25px #38bdf8;
+
+}
+
+
+
+.card h3{
+
+    color:#38bdf8;
+
+    font-size:26px;
+
+}
+
+
+
+.card h2{
+
+    font-size:35px;
+
+    margin:20px 0;
+
+}
+
+
+
+.card p{
+
+    color:#cbd5e1;
+
+    margin-bottom:20px;
+
+}
+
+
+
+/* Buttons */
+
+button{
+
+    background:#38bdf8;
+
+    border:none;
+
+    padding:13px 30px;
+
+    border-radius:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+}
+
+
+
+button:hover{
+
+    background:#0284c7;
+
+    color:white;
+
+}
+
+
+
+/* Offers */
+
+.offer-title{
+
+    margin-top:60px;
+
+}
+
+
+
+.offer{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+    gap:20px;
+
+}
+
+
+
+.offer div{
+
+    background:#1e293b;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    text-align:center;
+
+}
+
+
+
+.offer h3{
+
+    color:#facc15;
+
+    margin-bottom:10px;
+
+}
+
+
+.offer p{
+
+    color:#cbd5e1;
+
+}
+
+
+
+/* Mobile */
+
+@media(max-width:600px){
+
+header h1{
+
+    font-size:30px;
+
+}
+
+
+.container{
+
+    width:95%;
+
+}
+
+}
+/* Navigation */
+
+nav{
+
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#020617;
+border-bottom:1px solid #334155;
+
+}
+
+
+.logo{
+
+font-size:25px;
+font-weight:bold;
+color:#38bdf8;
+
+}
+
+
+
+.menu a{
+
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-size:16px;
+
+}
+
+
+.menu a:hover{
+
+color:#38bdf8;
+
+}
+
+
+
+/* Animation */
+
+.card{
+
+animation:showCard 0.6s ease;
+
+}
+
+
+@keyframes showCard{
+
+from{
+
+opacity:0;
+transform:translateY(30px);
+
+}
+
+to{
+
+opacity:1;
+transform:translateY(0);
+
+}
+
+}
+
+
+
+/* Footer */
+
+footer{
+
+background:#020617;
+text-align:center;
+padding:20px;
+margin-top:40px;
+color:#94a3b8;
+
+}

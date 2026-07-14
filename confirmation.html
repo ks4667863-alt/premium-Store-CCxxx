@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Order Confirmation</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Order Confirmed</h1>
+<p>Thank you for your order</p>
+
+</header>
+
+<div class="container">
+
+<div class="card">
+
+<h2>Your Order Details</h2>
+
+<p id="details"></p>
+
+</div>
+
+</div>
+
+<script>
+
+let data = JSON.parse(localStorage.getItem("orderData"));
+
+
+if(data){
+
+document.getElementById("details").innerHTML =
+
+"Order ID: " + data.id +
+"<br><br>" +
+
+"Name: " + data.name +
+"<br><br>" +
+
+"Email: " + data.email +
+"<br><br>" +
+
+"Plan: " + data.plan;
+
+}
+else{
+
+document.getElementById("details").innerHTML =
+"No order found.";
+
+}
+
+</script>
+
+</body>
+
+</html>
